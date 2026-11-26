@@ -14,7 +14,8 @@ public class Main {
   book1.printInfo();
   Members m1 = new Members(1007,"Ahmed","00826") ;  
   m1.printInfo();
-     
+  book1.setIssued(true);  
+  book1.printInfo();
      
      
  }  

@@ -36,7 +36,7 @@ public class Book {
         return isIssued;
     }
 
-    public void setIsIssued(boolean isIssued) {
+    public void setIssued(boolean isIssued) {
         this.isIssued = isIssued;
     }
     public void printInfo(){
