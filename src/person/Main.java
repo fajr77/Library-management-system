@@ -12,8 +12,8 @@ public class Main {
  public static void main(String[]args) {
   Book book1 = new Book(1002,"Emma","Jane Austen",false);
   book1.printInfo();
-     
-     
+  Members m1 = new Members(1007,"Ahmed","00826") ;  
+  m1.printInfo();
      
      
      
