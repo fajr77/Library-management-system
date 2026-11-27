@@ -22,4 +22,12 @@ public class Library {
       b.printInfo();    
      }   
     }
+    public Book findBookByTitle(String title){
+     for(Book b : books){
+     if(b.getTitle().equals(title)){
+       return b;  
+     }
+     }   
+     return null;
+    }
 }

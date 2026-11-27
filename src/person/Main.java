@@ -19,6 +19,22 @@ public class Main {
   Library library1 = new Library();
   library1.addBook(book1);
   library1.showBooks();
-     
+  Book book2 = new Book(1003,"Frog and toad","Arnollad Lobel",false); 
+  library1.addBook(book2); 
+  Book result1 =library1.findBookByTitle("Emma");
+  if(result1 != null){
+      System.out.println("Book is found: ");
+      result1.printInfo();
+  }else{
+      System.out.println("Book not found");
+  }
+  Book result2 =library1.findBookByTitle("harry potter");
+  if(result2 != null){
+      System.out.println("Book is found: " );
+      result2.printInfo();
+  }else{
+      System.out.println("Book not found");
+  }
+  
  }  
 }
