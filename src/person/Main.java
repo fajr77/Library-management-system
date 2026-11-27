@@ -16,7 +16,9 @@ public class Main {
   m1.printInfo();
   book1.setIssued(true);  
   book1.printInfo();
-     
+  Library library1 = new Library();
+  library1.addBook(book1);
+  library1.showBooks();
      
  }  
 }
